@@ -80,6 +80,31 @@ python scripts/compare_protocols.py --export
 python scripts/measure_kappa.py
 ```
 
+## 5. Additional checks (revision)
+
+Output goes to `results/revision/`.
+
+```bash
+python scripts/revision_server.py small-sigma             # GPU, saved seed-0 models -> small_sigma.csv
+python scripts/revision_server.py coreset --ratios 0.05 0.10   # GPU, refits PatchCore -> patchcore_coreset.csv
+python scripts/revision_kappa.py                 # kappa_kernels.csv
+python scripts/revision_attenuation_test.py      # attenuation_test_seed0.csv
+python scripts/revision_bootstrap.py             # bootstrap_two_level.csv
+python scripts/revision_noise_redraw.py          # noise_redraw.csv
+python scripts/revision_coreset_compare.py       # patchcore_coreset_summary.csv
+```
+
+- `small-sigma`: Gaussian noise of sigma 0.01 to 0.04 at the model input, which
+  fills the gap below the lowest main-sweep level for the attenuation test.
+- `coreset`: PatchCore (seed 0) with 5% and 10% coresets under all conditions
+  at the model input and the noise conditions at native resolution.
+- `revision_kappa.py`: noise attenuation by the resize for several kernels,
+  native sizes and spatially correlated noise.
+- `revision_attenuation_test.py`: the attenuation test with and without the
+  extra small-sigma levels.
+- `revision_bootstrap.py`: two-level bootstrap over categories and test images.
+- `revision_noise_redraw.py`: variability caused by the random noise draw.
+
 ## Notes
 
 - Anomalib maps every score s to (s − t)/(max − min) + 0.5, with the F1
@@ -105,3 +130,4 @@ python scripts/measure_kappa.py
 | `results/image_scores.csv` | per-image raw score and threshold, seed-0 models |
 | `results/tables/*.csv` | placement comparison and numbers quoted in the text |
 | `results/training_times.csv` | training time per model, main sweep (from the run logs) |
+| `results/revision/*.csv` | additional checks of Section 5 above |

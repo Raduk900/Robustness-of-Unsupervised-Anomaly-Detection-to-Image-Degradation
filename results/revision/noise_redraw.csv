@@ -1,0 +1,5 @@
+comparison,family,n,single_mean_abs,single_max_abs,cat_mean_mean_abs,cat_mean_max_abs,table_cell_max_abs
+main sweep vs raw-score check (clamped),noise,480,0.0224,0.2661,0.0092,0.0313,0.0086
+main sweep vs raw-score check (clamped),non-noise,1500,0.0,0.0,0.0,0.0,0.0
+raw-score check vs per-image run (raw),noise,480,0.0488,0.246,0.0136,0.0372,0.0167
+raw-score check vs per-image run (raw),non-noise,1500,0.0,0.0032,0.0,0.0002,0.0001

@@ -1,0 +1,61 @@
+noise,kernel,native,kappa,attenuation
+independent,bilinear_antialias (Anomalib),512,0.6266,3.192
+independent,bilinear_antialias (Anomalib),700,0.6677,4.096
+independent,bilinear_antialias (Anomalib),768,0.7046,4.258
+independent,bilinear_antialias (Anomalib),1024,0.6575,6.084
+independent,bilinear_antialias (Anomalib),1536,0.6628,9.053
+independent,bilinear_antialias (Anomalib),2048,0.6648,12.034
+independent,bilinear_no_antialias,512,1.0001,2.0
+independent,bilinear_no_antialias,700,1.8216,1.501
+independent,bilinear_no_antialias,768,3.0025,0.999
+independent,bilinear_no_antialias,1024,2.0003,2.0
+independent,bilinear_no_antialias,1536,3.0001,2.0
+independent,bilinear_no_antialias,2048,4.0036,1.998
+independent,bicubic_antialias,512,0.8079,2.476
+independent,bicubic_antialias,700,0.8151,3.354
+independent,bicubic_antialias,768,0.8159,3.677
+independent,bicubic_antialias,1024,0.8142,4.913
+independent,bicubic_antialias,1536,0.8141,7.37
+independent,bicubic_antialias,2048,0.8146,9.821
+independent,bicubic_no_antialias,512,1.4439,1.385
+independent,bicubic_no_antialias,700,2.3438,1.167
+independent,bicubic_no_antialias,768,2.9959,1.001
+independent,bicubic_no_antialias,1024,2.8921,1.383
+independent,bicubic_no_antialias,1536,4.3408,1.382
+independent,bicubic_no_antialias,2048,5.7863,1.383
+independent,nearest,512,1.9995,1.0
+independent,nearest,700,2.733,1.001
+independent,nearest,768,2.9989,1.0
+independent,nearest,1024,4.0047,0.999
+independent,nearest,1536,6.0008,1.0
+independent,nearest,2048,8.0037,1.0
+independent,area (box),512,0.9992,2.002
+independent,area (box),700,0.7486,3.652
+independent,area (box),768,0.9997,3.001
+independent,area (box),1024,1.0011,3.995
+independent,area (box),1536,1.0003,5.998
+independent,area (box),2048,1.0008,7.993
+bayer_bilinear_demosaic,bilinear_antialias (Anomalib),512,1.2669,1.579
+bayer_bilinear_demosaic,bilinear_antialias (Anomalib),700,1.3959,1.959
+bayer_bilinear_demosaic,bilinear_antialias (Anomalib),768,1.4247,2.106
+bayer_bilinear_demosaic,bilinear_antialias (Anomalib),1024,1.4941,2.677
+bayer_bilinear_demosaic,bilinear_antialias (Anomalib),1536,1.5536,3.862
+bayer_bilinear_demosaic,bilinear_antialias (Anomalib),2048,1.5708,5.093
+gaussian_corr_l0.5,bilinear_antialias (Anomalib),512,0.8782,2.277
+gaussian_corr_l0.5,bilinear_antialias (Anomalib),700,0.9713,2.815
+gaussian_corr_l0.5,bilinear_antialias (Anomalib),768,1.0286,2.917
+gaussian_corr_l0.5,bilinear_antialias (Anomalib),1024,0.9909,4.037
+gaussian_corr_l0.5,bilinear_antialias (Anomalib),1536,1.0163,5.904
+gaussian_corr_l0.5,bilinear_antialias (Anomalib),2048,1.0293,7.773
+gaussian_corr_l1,bilinear_antialias (Anomalib),512,1.5014,1.332
+gaussian_corr_l1,bilinear_antialias (Anomalib),700,1.8038,1.516
+gaussian_corr_l1,bilinear_antialias (Anomalib),768,1.932,1.553
+gaussian_corr_l1,bilinear_antialias (Anomalib),1024,2.026,1.974
+gaussian_corr_l1,bilinear_antialias (Anomalib),1536,2.1959,2.732
+gaussian_corr_l1,bilinear_antialias (Anomalib),2048,2.2621,3.537
+gaussian_corr_l2,bilinear_antialias (Anomalib),512,1.833,1.091
+gaussian_corr_l2,bilinear_antialias (Anomalib),700,2.3842,1.147
+gaussian_corr_l2,bilinear_antialias (Anomalib),768,2.5908,1.158
+gaussian_corr_l2,bilinear_antialias (Anomalib),1024,3.0599,1.307
+gaussian_corr_l2,bilinear_antialias (Anomalib),1536,3.728,1.609
+gaussian_corr_l2,bilinear_antialias (Anomalib),2048,4.076,1.963
